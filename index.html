@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liga de Filósofos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Liga de Filósofos</h1>
+    </header>
+
+    <aside class="sidebar">
+        <h2>Opciones</h2>
+        <button type="button" class="save-btn">Guardar Tarjetas</button>
+        <button type="button" class="load-btn">Cargar Tarjetas</button>
+
+        <div class="sort-options">
+            <h3>Ordenar por:</h3>
+            <button class="sort-btn">A->Z</button>
+            <button class="sort-btn">Z->A</button>
+        </div>
+
+        <!-- Formulario para crear una nueva tarjeta -->
+        <div class="create-card-form">
+            <h3>Crear Nueva Tarjeta</h3>
+            <form>
+                <label>Nombre</label>
+                <input type="text" class="nombre" required>
+
+                <label>Imagen (URL)</label>
+                <input type="text" class="foto" required>
+
+                <label>País</label>
+                <input type="text" class="pais" required>
+
+                <label>Bandera (URL)</label>
+                <input type="text" class="bandera" required>
+
+                <label>Corriente Filosófica</label>
+                <input type="text" class="corriente" required>
+
+                <label>Arma Principal</label>
+                <input type="text" class="arma" required>
+
+                <h4>Habilidades (0-4)</h4>
+                <label>Sabiduría</label>
+                <input type="number" class="skills" min="0" max="4" required>
+
+                <label>Oratoria</label>
+                <input type="number" class="skills" min="0" max="4" required>
+
+                <label>Lógica</label>
+                <input type="number" class="skills" min="0" max="4" required>
+
+                <label>Innovación</label>
+                <input type="number" class="skills" min="0" max="4" required>
+
+                <button type="submit" class="create-btn">Crear Tarjeta</button>
+            </form>
+        </div>
+    </aside>
+
+    <main>
+        <section class="cards-container">
+            <!-- Aquí se generarán las tarjetas dinámicamente -->
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Clasificador de Filósofos</p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
